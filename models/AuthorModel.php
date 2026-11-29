@@ -1,34 +1,34 @@
 <?php
 
-/**
- * On récupère l'auteur à partir de son id
- *
- * @param int $author_id
- */
-function getAuthor(int $author_id ): array|false {
+// /**
+//  * On récupère l'auteur à partir de son id
+//  *
+//  * @param int $author_id
+//  */
+// function getAuthor(int $author_id ): array|false {
     
-    global $pdo;
+//     global $pdo;
 
-    $stmt = $pdo->prepare('SELECT * FROM `authors` WHERE `id` = ?');
+//     $stmt = $pdo->prepare('SELECT * FROM `authors` WHERE `id` = ?');
 
-    $stmt->execute([$author_id]);
+//     $stmt->execute([$author_id]);
 
-    return $author = $stmt->fetch();
-}
+//     return $author = $stmt->fetch();
+// }
 
-/**
- * On récupère les livres de l'auteur à partir de son id
- */
-function getAuthorsBooks (int $author_id): array {
+// /**
+//  * On récupère les livres de l'auteur à partir de son id
+//  */
+// function getAuthorsBooks (int $author_id): array {
     
-    global $pdo;
+//     global $pdo;
     
-    $stmt = $pdo->prepare('SELECT * FROM `books` WHERE `books`.`author_id` = ?');
+//     $stmt = $pdo->prepare('SELECT * FROM `books` WHERE `books`.`author_id` = ?');
 
-    $stmt->execute([$author_id]);
+//     $stmt->execute([$author_id]);
 
-    return $books = $stmt->fetchAll();
-}
+//     return $books = $stmt->fetchAll();
+// } -->
 
 class AuthorModel
 {
