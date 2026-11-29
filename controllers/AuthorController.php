@@ -73,3 +73,4 @@ class AuthorController
 
         renderViews('authors/showAuthors', compact('title', 'heading', 'author', 'books'));
     }
+}
