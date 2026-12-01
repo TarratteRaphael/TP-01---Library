@@ -1,7 +1,7 @@
 <?php
-namespace TP01-Library\Controllers\AuthorController;
+namespace Library\Controllers;
 
-use \Controllers\AuthorModel;
+use Library\Models\AuthorModel;
 /**
  * Gère la page d'un auteur et de ses livres.
  */

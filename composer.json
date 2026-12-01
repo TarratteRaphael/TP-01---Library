@@ -2,7 +2,7 @@
     "name": "jaray/tp01-library",
     "autoload": {
         "psr-4": {
-            "library": "src/"
+            "Library\\": "src/"
         }
     },
     "authors": [

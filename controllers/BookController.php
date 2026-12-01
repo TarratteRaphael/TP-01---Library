@@ -1,5 +1,7 @@
 <?php
+namespace Library\Controllers;
 
+use Library\Models\BookModel;
 // /**
 //  * Affiche la page de détail d'un livre (404 si le livre n'existe pas).
 //  */

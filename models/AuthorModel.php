@@ -1,5 +1,8 @@
 <?php
 
+namespace Library\Models;
+
+use Library\Database\Database;
 class AuthorModel
 {
     private PDO $pdo;
