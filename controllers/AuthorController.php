@@ -1,5 +1,5 @@
 <?php
-namespace TP 01 - Library\Controllers\AuthorController;
+namespace TP01-Library\Controllers\AuthorController;
 
 use \Controllers\AuthorModel;
 /**
