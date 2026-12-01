@@ -2,6 +2,7 @@
 namespace Library\Controllers;
 
 use Library\Models\AuthorModel;
+use function Library\utils\renderViews;
 /**
  * Gère la page d'un auteur et de ses livres.
  */

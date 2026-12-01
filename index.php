@@ -5,7 +5,6 @@ require_once DOCUMENT_ROOT . '/vendor/autoload.php';
 
 use Library\Controllers\BookController;
 use Library\Controllers\AuthorController;
-use Library\Database\Database;
 
 // Pour le passage en POO
 
