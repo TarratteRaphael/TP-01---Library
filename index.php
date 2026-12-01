@@ -1,6 +1,7 @@
 <?php
 
-    
+require 'vendor/autoload.php';
+
 // Pour le passage en POO
 
 require_once __DIR__ . '/config/config.php';
