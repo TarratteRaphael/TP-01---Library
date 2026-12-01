@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/config/config.php';
-require_once __DIR__ . '/src/utils/viewUtils.php';
+require_once DOCUMENT_ROOT . '/src/utils/viewUtils.php';
 require_once DOCUMENT_ROOT . '/vendor/autoload.php';
 
 use Library\Controllers\BookController;
