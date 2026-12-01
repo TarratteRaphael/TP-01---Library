@@ -42,6 +42,6 @@ class AuthorController
         $title = $author['name'];
         $heading = $author['name'];
 
-        ViewUtils::renderViews('authors/showAuthors', compact('title', 'heading', 'author', 'books'));
+        ViewUtils::renderViews('authors/show', compact('title', 'heading', 'author', 'books'));
     }
 }

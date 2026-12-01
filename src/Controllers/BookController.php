@@ -52,7 +52,7 @@ class BookController
         $title = $book['title'];
         $heading = $book['title'];
 
-        ViewUtils::renderViews('books/showBooks', compact('title', 'heading', 'book'));
+        ViewUtils::renderViews('books/show', compact('title', 'heading', 'book'));
     }
 
     /**
