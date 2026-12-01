@@ -2,6 +2,8 @@
 
 namespace Library\Models;
 
+use PDO;
+
 use Library\Database\Database;
 class AuthorModel
 {

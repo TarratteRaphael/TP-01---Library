@@ -2,6 +2,7 @@
 namespace Library\Controllers;
 
 use Library\Models\BookModel;
+use function Library\utils\renderViews;
 // /**
 //  * Affiche la page de détail d'un livre (404 si le livre n'existe pas).
 //  */

@@ -1,10 +1,10 @@
 <?php
 require_once __DIR__ . '/config/config.php';
+require_once __DIR__ . '/src/utils/viewUtils.php';
 require_once DOCUMENT_ROOT . '/vendor/autoload.php';
 
 use Library\Controllers\BookController;
 use Library\Controllers\AuthorController;
-
 use Library\Database\Database;
 
 // Pour le passage en POO
