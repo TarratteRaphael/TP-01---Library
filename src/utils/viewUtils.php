@@ -7,8 +7,8 @@ class ViewUtils
     {
         extract($data);
         ob_start();
-        require_once DOCUMENT_ROOT . '/src/templates/' . $template . '.php';
+        require_once DOCUMENT_ROOT . '/templates/' . $template . '.php';
         $main = ob_get_clean();
-        require_once DOCUMENT_ROOT . '/src/templates/default.php';
+        require_once DOCUMENT_ROOT . '/templates/default.php';
     }
 }
