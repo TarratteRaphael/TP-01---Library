@@ -1,0 +1,16 @@
+{
+    "name": "jaray/tp01-library",
+    "autoload": {
+        "psr-4": {
+            "Library\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "TarratteRaphael",
+            "email": "raphtrt80@gmail.com"
+        }
+    ],
+    "require": {}
+
+}
