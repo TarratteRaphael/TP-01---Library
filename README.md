@@ -91,18 +91,18 @@ La base de données SQLite contient deux tables reliées par une clé étrangèr
 │   │       AuthorModel.php
 │   │       BookModel.php
 │   │       
-│   ├───templates
-│   │   │   default.php
-│   │   │   
-│   │   ├───authors
-│   │   │       show.php
-│   │   │       
-│   │   └───books
-│   │           index.php
-│   │           show.php
-│   │           
 │   └───utils
-│           ViewUtils.php
+│           viewUtils.php
+│           
+├───templates
+│   │   default.php
+│   │   
+│   ├───authors
+│   │       show.php
+│   │       
+│   └───books
+│           index.php
+│           show.php
 │           
 └───vendor
     │   autoload.php
@@ -114,7 +114,7 @@ La base de données SQLite contient deux tables reliées par une clé étrangèr
             autoload_real.php
             autoload_static.php
             ClassLoader.php
-            LICENSE
+            LICENSE  
 ```
 
 ### Fonctionnement
