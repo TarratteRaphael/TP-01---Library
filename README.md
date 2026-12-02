@@ -95,12 +95,11 @@ La base de données SQLite contient deux tables reliées par une clé étrangèr
 │   │   │   default.php
 │   │   │   
 │   │   ├───authors
-│   │   │       showAuthors.php
+│   │   │       show.php
 │   │   │       
 │   │   └───books
-│   │           default.php
 │   │           index.php
-│   │           showBooks.php
+│   │           show.php
 │   │           
 │   └───utils
 │           ViewUtils.php
