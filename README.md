@@ -54,26 +54,67 @@ La base de données SQLite contient deux tables reliées par une clé étrangèr
 
 ```
 /
-├── index.php            # Point d'entrée et routeur
-├── config/
-│   └── config.php       # Constante DOCUMENT_ROOT
-├── database/
-│   └── db_connect.php   # Connexion PDO à SQLite
-├── models/
-│   ├── authors.php      # Requêtes SQL sur les auteurs
-│   └── books.php        # Requêtes SQL sur les livres
-├── controllers/
-│   ├── authors.php      # Logique de la page auteur
-│   └── books.php        # Logique des pages livres (liste, détail, suppression)
-├── templates/
-│   ├── partials/        # header.php et footer.php communs
-│   ├── authors/         # showAuthors.php
-│   └── books/           # index.php (liste) et showBooks.php (détail)
-└── assets/
-    ├── css/             # Feuilles de style (SCSS compilé en CSS)
-    ├── js/              # scripts.js (confirmation de suppression)
-    ├── img/             # Logo
-    └── sql/             # Base SQLite
+│   .gitignore
+│   composer.json
+│   database.sqlite
+│   index.php
+│   README.md
+│   
+├───assets
+│   ├───css
+│   │       style.css
+│   │       style.css.map
+│   │       style.scss
+│   │       
+│   ├───img
+│   │       open-book.svg
+│   │       
+│   ├───js
+│   │       scripts.js
+│   │       
+│   └───sql
+│           database.sqlite
+│           library.sql
+│           
+├───config
+│       config.php
+│       
+├───src
+│   ├───Controllers
+│   │       AuthorController.php
+│   │       BookController.php
+│   │       
+│   ├───Database
+│   │       Database.php
+│   │       
+│   ├───Models
+│   │       AuthorModel.php
+│   │       BookModel.php
+│   │       
+│   ├───templates
+│   │   │   default.php
+│   │   │   
+│   │   ├───authors
+│   │   │       show.php
+│   │   │       
+│   │   └───books
+│   │           index.php
+│   │           show.php
+│   │           
+│   └───utils
+│           ViewUtils.php
+│           
+└───vendor
+    │   autoload.php
+    │   
+    └───composer
+            autoload_classmap.php
+            autoload_namespaces.php
+            autoload_psr4.php
+            autoload_real.php
+            autoload_static.php
+            ClassLoader.php
+            LICENSE
 ```
 
 ### Fonctionnement

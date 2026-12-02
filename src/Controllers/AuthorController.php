@@ -1,5 +1,8 @@
 <?php
+namespace Library\Controllers;
 
+use Library\Models\AuthorModel;
+use Library\utils\ViewUtils;
 /**
  * Gère la page d'un auteur et de ses livres.
  */
@@ -39,6 +42,6 @@ class AuthorController
         $title = $author['name'];
         $heading = $author['name'];
 
-        renderViews('authors/showAuthors', compact('title', 'heading', 'author', 'books'));
+        ViewUtils::renderViews('authors/show', compact('title', 'heading', 'author', 'books'));
     }
 }

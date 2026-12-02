@@ -1,5 +1,8 @@
 <?php 
+namespace Library\Models;
 
+use Library\Database\Database;
+use PDO;
 /**
  * Gère les requêtes SQL liées aux livres.
  */

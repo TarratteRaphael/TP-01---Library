@@ -1,5 +1,8 @@
 <?php
+namespace Library\Controllers;
 
+use Library\Models\BookModel;
+use Library\utils\ViewUtils;
 // /**
 //  * Affiche la page de détail d'un livre (404 si le livre n'existe pas).
 //  */
@@ -22,7 +25,7 @@ class BookController
         $title = 'Accueil';
         $heading = 'Catalogue des livres';
 
-        renderViews('books/index', compact('title', 'heading', 'books'));
+       ViewUtils::renderViews('books/index', compact('title', 'heading', 'books'));
     }
         /**
      * Affiche la page de détail d'un livre (404 si le livre n'existe pas).
@@ -49,7 +52,7 @@ class BookController
         $title = $book['title'];
         $heading = $book['title'];
 
-        renderViews('books/showBooks', compact('title', 'heading', 'book'));
+        ViewUtils::renderViews('books/show', compact('title', 'heading', 'book'));
     }
 
     /**
